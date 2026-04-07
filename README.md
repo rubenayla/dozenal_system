@@ -119,6 +119,8 @@ Also, with decimal base you can know if any number is divisible by 2 or 5 just l
 
 Counting in threes, fours and sixes creates easy patterns in base 12, but not in decimal, where only 5s are easy. 3 6 9 12 15 18 21 24 27 30 vs **3 6 9** 1**0** 1**3** 1**6** 1**9** 2**0** (3690...)
 
+This directly affects multiplication tables: when the multiplier is a divisor of the base, the last digit cycles back to zero every few steps, creating a short repeating pattern that's easy to memorize. In base 12, the tables of 2, 3, 4, and 6 all have this property. In decimal, only 2 and 5 do. The smaller tables are the ones we use most often, so base 12 makes the most common tables (3, 4, 6) easy, while decimal only makes 5 easy — a bad trade.
+
 If you were writing dimensions in a computer program, in decimal, you would not be able to write a third of a millimeter as a dimension, because you would have to write 0.33333333, inexactly with rounding errors. You would need fractions. In dozenal base you could write 0;4.
 
 To express 1/4 we say 0;3 (3/12) instead of 0.25 (25/100).
