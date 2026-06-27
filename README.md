@@ -94,7 +94,7 @@ Division by 5 is worse, but that's greatly compensated when looking at divisions
 - $\frac{1}{5} = 0.2$ vs $\frac{1;}{5} = 0;2497...$
 - $\frac{1}{6} = 0.1666...$ vs $\frac{1;}{6} = 0;2$
 - $\frac{1}{8} = 0.125$ vs $\frac{1;}{8} = 0;16$
-- $\frac{1}{9} = 0.1111...$ vs $\frac{1;}{9} = 0;13$
+- $\frac{1}{9} = 0.1111...$ vs $\frac{1;}{9} = 0;14$
 
 This is because these numbers are often multiples of 3 and 4, and work well in dozenal base.
 
@@ -110,7 +110,7 @@ Here's a table summarizing common divisions:
 | $\frac{1}{6}$ | 0.1666...   | 0;2        | Better         |
 | $\frac{1}{7}$ | 0.142857... | 0;186A3... | About the same |
 | $\frac{1}{8}$ | 0.125       | 0;16       | Better         |
-| $\frac{1}{9}$ | 0.1111...   | 0;13       | Better         |
+| $\frac{1}{9}$ | 0.1111...   | 0;14       | Better         |
 
 12 is the smallest number with 4 factors. A highly composite number. So it's a good choice. The only close alternative would be base 6, but seems too small.
 
